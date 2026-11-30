@@ -1,0 +1,9 @@
+cubeta_mora,estado_siguiente,cuentas,saldo_insoluto,roll_rate_cuentas
+0_Vigente,0_Vigente,1,10200.0,0.5
+0_Vigente,1_Mora_1_29,1,10000.0,0.5
+1_Mora_1_29,2_Mora_30_59,2,19300.0,1.0
+2_Mora_30_59,0_Vigente,1,14250.0,0.25
+2_Mora_30_59,1_Mora_1_29,1,8500.0,0.25
+2_Mora_30_59,2_Mora_30_59,1,9000.0,0.25
+2_Mora_30_59,3_Mora_60_mas,1,12500.0,0.25
+3_Mora_60_mas,3_Mora_60_mas,3,38500.0,1.0
