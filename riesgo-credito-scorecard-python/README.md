@@ -10,8 +10,8 @@ Proyecto aplicado de analítica de riesgo crediticio desarrollado en **Python** 
 - **Validación Train/Test y Out-of-Time:** Verificación sin fuga de datos (`Gini` en *Train* vs. *Test* y *In-Time* vs. *Out-of-Time*) y diagnóstico de descalibración de nivel (*level shift*) en ventanas futuras.
 
 ## Estructura del repositorio
-- `notebooks/01_scorecard_pd_pdo_validacion.ipynb`: WOE/IV, regresión logística, escalamiento PDO, Gini, KS y PSI.
-- `notebooks/02_vintage_roll_rates_el_oot.ipynb`: *Vintage*, *Roll Rates*, cálculo de $EL$ y validación *Train/Test* / *Out-of-Time*.
+- `01_scorecard_pd_pdo_validacion.ipynb`: WOE/IV, regresión logística, escalamiento PDO, Gini, KS y PSI.
+- `02_vintage_roll_rates_el_oot.ipynb`: *Vintage*, *Roll Rates*, cálculo de $EL$ y validación *Train/Test* / *Out-of-Time*.
 - `requirements.txt`: Dependencias del entorno de Python.
 
 ## Autor
